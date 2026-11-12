@@ -28,13 +28,7 @@ export class FilesService extends BaseService<File, FileCreationAttributes> {
     this.bucketName = this.configService.get('AWS_S3_BUCKET_NAME');
     this.urlExpiresIn = this.configService.get('AWS_S3_URL_EXPIRES_IN');
 
-    this.s3 = new S3({
-      region: this.configService.get('AWS_S3_REGION'),
-      credentials: {
-        accessKeyId: this.configService.get('AWS_S3_ACCESS_KEY'),
-        secretAccessKey: this.configService.get('AWS_S3_KEY_SECRET'),
-      },
-    });
+    this.s3 = new S3({ region: this.configService.get('AWS_S3_REGION') });
   }
 
   async createSignedUrl(fileKey: string, contentType: string): Promise<PresignedPost> {

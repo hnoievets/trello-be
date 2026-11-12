@@ -9,7 +9,6 @@ export async function setupSwagger(
   const config = new DocumentBuilder()
     .setTitle(configService.get('SWAGGER_TITLE'))
     .setVersion('1.0')
-    .addServer(configService.get('SWAGGER_BACKEND_URL'))
     .addBearerAuth()
     .build();
 

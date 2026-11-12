@@ -22,7 +22,8 @@
     "m:create": "sequelize-cli migration:create --name",
     "migrate": "npx sequelize db:migrate",
     "migrate:undo": "npx sequelize db:migrate:undo",
-    "seeds": "npx sequelize db:seed"
+    "seeds": "npx sequelize db:seed",
+    "tf-lint": "terraform fmt -check && terraform validate"
   },
   "dependencies": {
     "@aws-sdk/client-ses": "^3.723.0",

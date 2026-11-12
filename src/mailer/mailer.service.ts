@@ -22,10 +22,6 @@ export class MailerService {
 
     const ses = new aws.SES({
       region: this.configService.get('AWS_SES_REGION'),
-      credentials: {
-        accessKeyId: this.configService.get('AWS_SES_ACCESS_KEY'),
-        secretAccessKey: this.configService.get('AWS_SES_KEY_SECRET'),
-      },
       apiVersion: '2013-12-01',
     });
 

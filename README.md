@@ -39,6 +39,7 @@ Backend API for a Kanban-style project management tool with authentication, real
 * [Socket.IO](https://socket.io/docs/v4) - WebSocket features
 * [Docker](https://www.docker.com/) - Containerizatoin
 * AWS (SES, S3),
+* Terraform - IaC
 
 
 ## Project setup
