@@ -43,3 +43,26 @@ lerna-debug.log*
 config/*
 *.toml
 /env.json
+
+
+# Terraform
+# Local object folders
+.terraform/
+
+# State files
+*.tfstate
+*.tfstate.backup
+
+# Variables files
+*.tfvars
+*.tfvars.json
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Temporary files and logs
+.terraform.lock.hcl
+crash.log
